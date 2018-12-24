@@ -10,9 +10,15 @@ Alter database
 ALTER DATABASE your-db-name CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
 
+Check database server charset
+```
+SHOW VARIABLES LIKE 'char%'; SHOW VARIABLES LIKE 'collation%';
+```
+
 Check database charset
 ```
-SELECT default_character_set_name FROM information_schema.SCHEMATA WHERE schema_name = "schemaname";
+SELECT default_character_set_name FROM information_schema.SCHEMATA
+WHERE schema_name = "schemaname";
 ```
 
 Check table charset
